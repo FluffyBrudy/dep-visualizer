@@ -1,0 +1,274 @@
+:root {
+  color-scheme: light;
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-width: 112px;
+  height: 34px;
+  padding: 0 10px;
+  border: 1px solid #dfe4ee;
+  border-radius: 7px;
+  background: #f7f8fc;
+  color: #64718a;
+  font-size: 12px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.theme-toggle:hover {
+  background: #edf0fa;
+  border-color: #c4cdeb;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  background: #171d27;
+  color: #d6deeb;
+  scrollbar-color: #455168 #202836;
+}
+:root[data-theme="dark"] body {
+  background: #171d27;
+}
+:root[data-theme="dark"] * {
+  border-color: #354155;
+}
+:root[data-theme="dark"]
+  :is(
+    .topbar,
+    .panel,
+    .stats,
+    .editor-toolbar select,
+    textarea,
+    .sample-actions button,
+    .secondary-button,
+    .search-field,
+    .version-tabs button,
+    .compat-consumer,
+    .target-label input
+  ) {
+  background: #202836;
+}
+:root[data-theme="dark"]
+  :is(.editor-toolbar, .package-list, .version-header, .path-row) {
+  background: #1c2431;
+}
+:root[data-theme="dark"] :is(.brand-icon, .empty-icon, .compat-panel) {
+  background: #242d40;
+  border-color: #3b4965;
+}
+:root[data-theme="dark"]
+  :is(.brand-icon, .intro h1 > span, .text-button, .empty-icon) {
+  color: #a4b4f2;
+}
+:root[data-theme="dark"]
+  :is(.brand-tag, .format-badge, .compat-status, h4 > span) {
+  background: #2b3548;
+  color: #aab7cb;
+}
+:root[data-theme="dark"]
+  :is(
+    .eyebrow,
+    .intro p,
+    .privacy,
+    .editor-toolbar,
+    .editor-toolbar > span,
+    .sample-actions > span,
+    .sample-actions button,
+    .secondary-button,
+    .stats > div > span,
+    .stats small,
+    .filter-prefix,
+    .check-label,
+    .list-heading,
+    .package-meta,
+    .detail-header p,
+    .version-tabs button,
+    .version-caption,
+    .occurrence-count,
+    h4,
+    .consumer-table-head,
+    .consumer-row code,
+    .consumer-row small,
+    .section-hint,
+    .path-row summary,
+    .path-nodes,
+    .path-nodes code,
+    .path-nodes small,
+    .path-nodes .source-ref,
+    .scope-note,
+    .empty-state h2,
+    .empty-state p,
+    .command-hints > span,
+    .empty-detail,
+    .list-empty,
+    footer,
+    .compat-description,
+    .target-label,
+    .compat-disclosure,
+    .compat-meta,
+    .compat-limit,
+    .compat-summary,
+    .compat-consumer-heading code,
+    .compat-current,
+    .compat-ranges,
+    .compat-ranges small,
+    .release-candidate small,
+    .compat-note,
+    .lookup-selection legend
+  ) {
+  color: #a2afc4;
+}
+:root[data-theme="dark"] .muted {
+  color: #a2afc4 !important;
+}
+:root[data-theme="dark"]
+  :is(
+    .search-field input,
+    textarea,
+    .editor-toolbar select,
+    .target-label input,
+    .package-name strong,
+    .path-nodes strong,
+    .compat-description strong
+  ) {
+  color: #d6deeb;
+}
+:root[data-theme="dark"] :is(input, textarea)::placeholder {
+  color: #8796ae;
+}
+:root[data-theme="dark"] .package-name {
+  color: #9aaad0;
+}
+:root[data-theme="dark"]
+  :is(
+    .package-button:hover,
+    .secondary-button:hover,
+    .sample-actions button:hover,
+    .theme-toggle:hover
+  ) {
+  background: #2b354b;
+  border-color: #526487;
+}
+:root[data-theme="dark"]
+  :is(.package-button.active, .version-tabs button.selected) {
+  background: #303c59;
+  border-color: #53658e;
+  color: #c0cafa;
+}
+:root[data-theme="dark"]
+  :is(.active .package-name, .active .package-name strong) {
+  color: #bfcbff;
+}
+:root[data-theme="dark"]
+  :is(
+    .mini-versions code,
+    .command-hints code,
+    .consumer-row code.range,
+    .version-tabs span
+  ) {
+  background: #2c3549;
+  border-color: #465471;
+  color: #bdc9e9;
+}
+:root[data-theme="dark"] .duplicate-badge {
+  background: #3b3225;
+  border-color: #6c5737;
+  color: #e2c187;
+}
+:root[data-theme="dark"] :is(.duplicate-stat strong, .status-blocked) {
+  color: #dec080;
+}
+:root[data-theme="dark"] .status-supported {
+  color: #8acdb5;
+}
+:root[data-theme="dark"] .status-unknown {
+  color: #acb8cc;
+}
+:root[data-theme="dark"] :is(.compat-error, .path-note) {
+  color: #e2b19b;
+}
+:root[data-theme="dark"] .diagnostics {
+  background: #342e25;
+  border-color: #65553c;
+  color: #e3c89d;
+}
+:root[data-theme="dark"] .diagnostics summary span {
+  color: #ccb994;
+}
+:root[data-theme="dark"] .highlight {
+  background: #51442b;
+  color: #f1d99d;
+}
+:root[data-theme="dark"] .notice {
+  background: #2b3550;
+  color: #c1ccef;
+}
+:root[data-theme="dark"] .notice button {
+  color: #cbd3ff;
+}
+:root[data-theme="dark"]
+  :is(.npmgraph-link, .release-candidate > code, .compat-ranges code) {
+  color: #b3c2ff;
+  text-decoration-color: #64769e;
+}
+:root[data-theme="dark"] .npmgraph-link:hover {
+  color: #d1daff;
+  text-decoration-color: currentColor;
+}
+:root[data-theme="dark"] .npmgraph-arrow {
+  color: #a4b5df;
+}
+:root[data-theme="dark"] .theme-toggle {
+  background: #283248;
+  border-color: #465575;
+  color: #c3ceed;
+}
+:root[data-theme="dark"] .primary-button {
+  background: #6676c9;
+  border-color: #7a8adb;
+  color: #fff;
+}
+:root[data-theme="dark"] .primary-button:hover {
+  background: #7686d4;
+}
+:root[data-theme="dark"] input[type="checkbox"] {
+  accent-color: #9eacf0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .theme-toggle {
+    transition:
+      background-color 0.15s ease,
+      border-color 0.15s ease;
+  }
+}
+@media (max-width: 700px) {
+  .header-actions {
+    gap: 10px;
+  }
+  .theme-toggle {
+    min-width: 104px;
+    height: 32px;
+    font-size: 11px;
+    padding: 0 8px;
+  }
+}
+@media (max-width: 380px) {
+  .header-actions .privacy {
+    display: none;
+  }
+}
+
+.session-note { color: #69758b; font-size: 11px; margin: 10px 2px 18px; line-height: 1.5; }
+:root[data-theme="dark"] .session-note { color: #a2afc4; }
+@media (max-width: 700px) { .header-actions .privacy { display: none; } }
+@media (max-width: 380px) {
+  .topbar { padding: 0 12px; }
+  .brand { font-size: 12px; gap: 6px; }
+  .brand-icon { width: 28px; height: 28px; }
+}
